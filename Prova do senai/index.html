@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adote um amigo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>ONG Patas Felizes</h1>
+        <p>Encontre seu novo melhor amigo</p>
+    </header>
+
+    <section class="banner">
+        <h2>Adote um Amigo</h2>
+        <p>Um lar cheio de amor começa com uma adoção</p>
+    </section>
+
+    <main>
+        <section class="destaque">
+            <h2>Pet em destaque</h2>
+
+            <img id="imagem"
+            src="https://i.pinimg.com/736x/96/2c/10/962c107200d752cdb84da61c5203199e.jpg"
+            alt="Mia">
+
+            <h3 id="nome">Mia</h3>
+            <p id="idade">3 anos</p>
+
+            <p id="descricao">
+                Uma gatinha muito bonitinha e adorável!
+            </p>
+
+            <button id="adotar" data-pet="mia">Adotar</button>
+        </section>
+
+        <section class="galeria">
+            <h2>Conheça nossos animais</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <img src="https://i.pinimg.com/736x/bd/cd/53/bdcd533ed9fbe584c23b7edf2b42cce4.jpg" alt="Thor">
+                    <h3>Thor</h3>
+                    <p>3 anos</p>
+                    <button class="adotar-pet" data-pet="thor">Adotar</button>
+                </div>
+
+                <div class="card">
+                    <img src="https://i.pinimg.com/736x/29/89/9d/29899d4f237907f581f8aaf2f7f87db2.jpg" alt="Ronaldo">
+                    <h3>Ronaldo</h3>
+                    <p>2 anos</p>
+                    <button class="adotar-pet" data-pet="ronaldo">Adotar</button>
+                </div>
+
+                <div class="card">
+                    <img src="https://i.pinimg.com/736x/85/8b/d8/858bd8a58baaf5a379889ce7386558f0.jpg" alt="Joh">
+                    <h3>Joh</h3>
+                    <p>5 anos</p>
+                    <button class="adotar-pet" data-pet="joh">Adotar</button>
+                </div>
+
+            </div>
+        </section>
+
+        
+        <div id="mensagem-adocao" class="mensagem"></div>
+
+    </main>
+
+    <footer>
+        <p>ONG Patas Felizes - Adotar é um ato de amor!</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
